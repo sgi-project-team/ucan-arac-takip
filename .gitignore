@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Veri seti ve model dosyaları
+data/*
+!data/README.md
+*.pt
+runs/
